@@ -41,9 +41,15 @@ Marks are always whole numbers and they can be converted into grades using the f
 1. Add a list of students to the course class.
 2. Print out an enrolment list for a course.
 
-## Design
+Design
+
+Testing Stage 1
 
 (https://raw.githubusercontent.com/BNU-CO452/bluej-apps21-StefanAllen19/master/app212-grades/tests/Test%201.PNG)  
+
+Testing Stage 2
+
+(https://raw.githubusercontent.com/BNU-CO452/bluej-apps21-StefanAllen19/master/app212-grades/tests/Test%202.png)
 
 ## Testing Stage 1
 
@@ -79,7 +85,7 @@ The text file should be stored in the repository, and a link to that file added 
 
 <em>To be added by the student</em>
 
-[Link to the Terminal Window Tests Stage 1](https://raw.githubusercontent.com/BNU-CO452/bluej-apps21-StefanAllen19/master/app212-grades/tests/Test%201.PNG)     
+[Link to the Terminal Window Tests Stage 1]()     
 [Link to the Terminal Window Tests Stage 2]()
 
 ## Real Marking System
