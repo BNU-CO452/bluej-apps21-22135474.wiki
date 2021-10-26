@@ -43,7 +43,7 @@ Marks are always whole numbers and they can be converted into grades using the f
 
 ## Design
 
-![Class Diagram](https://github.com/BNU-CO452-Derek/BlueJ-Apps21/blob/main/app213-grades/tests/app213-03.jpg)
+(https://raw.githubusercontent.com/BNU-CO452/bluej-apps21-StefanAllen19/master/app212-grades/tests/Test%201.PNG)  
 
 ## Testing Stage 1
 
