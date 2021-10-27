@@ -55,6 +55,15 @@ Testing Stage 2/2
 
 https://raw.githubusercontent.com/BNU-CO452/bluej-apps21-StefanAllen19/master/app212-grades/tests/Test%202.png
 
+Terminal 
+
+Link to the Terminal Window Tests Stage 1
+
+Link to the Terminal Window Tests Stage 2 (1/2)
+
+Link to the Terminal Window Tests Stage 2 (2/2)
+
+
 ## Testing Stage 1
 
 The following tests should be carried out first without any coding:-
@@ -86,14 +95,6 @@ Code needs to be added to:-
 
 The tests can be completed using the BlueJ object-bench and some test code.  The results recorded in the terminal window and saved as a text file.
 The text file should be stored in the repository, and a link to that file added here.
-
-<em>To be added by the student</em>
-
-[Link to the Terminal Window Tests Stage 1](https://github.com/BNU-CO452/bluej-apps21-StefanAllen19/blob/master/app212-grades/tests/Test01.txt) 
-
-[Link to the Terminal Window Tests Stage 2 (1/2)](https://github.com/BNU-CO452/bluej-apps21-StefanAllen19/blob/master/app212-grades/tests/test4modules.txt)    
-
-[Link to the Terminal Window Tests Stage 2 (2/2)](https://github.com/BNU-CO452/bluej-apps21-StefanAllen19/blob/master/app212-grades/tests/Test02.txt)
 
 ## Real Marking System
 ![BNU-CMS](https://github.com/BNU-CO452/BlueJ-Apps/blob/master/images/bnu-cms.jpg)
