@@ -3,9 +3,9 @@
 This application is modelled on the real situation of completing a BSc (Hons) Degree at Bucks New University, if 
 you are unfamiliar with that please read [The BSc Awards wiki page](https://github.com/BNU-CO452/BlueJ-Apps/wiki/BSc-Awards).
 
-The applications is used to calculate the final mark and grade for a student who has completed four modules as part of their course.  To complete a module the students must be awarded a mark of 40% or more.
+The application is used to calculate the final mark and grade for a student who has completed four modules as part of their course.  To complete a module the students must be awarded a mark of 40% or more.
 
-In this first version of the App you can assume that there will only ever be four modules in a course, and no final grade can calculated unless the student has completed four modules (passed with a mark of 40% or more).  
+In this first version of the App, you can assume that there will only ever be four modules in a course, and no final grade can be calculated unless the student has completed four modules (passed with a mark of 40% or more).  
 
 You can use an ArrayList to store 4 modules, or you can simply have four attributes in a Course, one for each of the modules.
 
@@ -41,9 +41,9 @@ Marks are always whole numbers and they can be converted into grades using the f
 1. Add a list of students to the course class.
 2. Print out an enrolment list for a course.
 
-Design
+Evidence
 
-Testing Stage 1
+Testing Stage 1  
 
 https://raw.githubusercontent.com/BNU-CO452/bluej-apps21-StefanAllen19/master/app212-grades/tests/Test%201.PNG
 
@@ -98,7 +98,7 @@ Code needs to be added to:-
 7. Calculate an average mark and grade for the Student's course.
 8. Print out the average mark and grade in the Student transcript.
 
-The tests can be completed using the BlueJ object-bench and some test code.  The results recorded in the terminal window and saved as a text file.
+The tests can be completed using the BlueJ object-bench and some test code. The results are recorded in the terminal window and saved as a text file.
 The text file should be stored in the repository, and a link to that file added here.
 
 ## Real Marking System
