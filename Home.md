@@ -3,7 +3,7 @@
 
 [Markdown Guide](https://www.markdownguide.org/getting-started/)
 
-[Watch this Video on How to Create Your Wiki Pages](https://youtu.be/pGLc8avz4e8)
+[Watch this video on How to Create Your Wiki Pages](https://youtu.be/pGLc8avz4e8)
 
 ## Course: {Student Course}
 A paragraph of your interests in computing and why you enrolled in your course
