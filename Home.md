@@ -1,5 +1,5 @@
-# Student Name: Home Page 
-## Student ID: {21900000}
+# Stefan Allen: Home Page 
+## Student ID: {22135474}
 
 [Markdown Guide](https://www.markdownguide.org/getting-started/)
 
