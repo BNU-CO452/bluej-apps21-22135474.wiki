@@ -45,15 +45,15 @@ Design
 
 Testing Stage 1
 
-(https://raw.githubusercontent.com/BNU-CO452/bluej-apps21-StefanAllen19/master/app212-grades/tests/Test%201.PNG)  
+https://raw.githubusercontent.com/BNU-CO452/bluej-apps21-StefanAllen19/master/app212-grades/tests/Test%201.PNG
 
 Testing Stage 1/2
 
-(https://raw.githubusercontent.com/BNU-CO452/bluej-apps21-StefanAllen19/master/app212-grades/tests/Test%204%20modules.png)
+https://raw.githubusercontent.com/BNU-CO452/bluej-apps21-StefanAllen19/master/app212-grades/tests/Test%204%20modules.png
 
 Testing Stage 2/2
 
-(https://raw.githubusercontent.com/BNU-CO452/bluej-apps21-StefanAllen19/master/app212-grades/tests/Test%202.png)
+https://raw.githubusercontent.com/BNU-CO452/bluej-apps21-StefanAllen19/master/app212-grades/tests/Test%202.png
 
 ## Testing Stage 1
 
