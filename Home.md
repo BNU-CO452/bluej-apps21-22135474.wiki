@@ -3,10 +3,7 @@
 
 [Markdown Guide](https://www.markdownguide.org/getting-started/)
 
-[Watch this video on How to Create Your Wiki Pages](https://youtu.be/pGLc8avz4e8)
-
-## Course: {Student Course}
-A paragraph of your interests in computing and why you enrolled in your course
+## Course: {Software Engineering}
 
 ## CO452 Lesson : {Fri 13:00 Derek}
 1. [App21-01-Enrollments](https://github.com/BNU-CO452/bluej-apps21-StefanAllen19/wiki/App21-01-Enrollments)   
