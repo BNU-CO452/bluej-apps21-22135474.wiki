@@ -53,7 +53,7 @@ https://raw.githubusercontent.com/BNU-CO452/bluej-apps21-StefanAllen19/master/ap
 
 Testing Stage 2/2
 
-https://raw.githubusercontent.com/BNU-CO452/bluej-apps21-StefanAllen19/master/app212-grades/tests/Test%202.png
+https://github.com/BNU-CO452/bluej-apps21-StefanAllen19/blob/master/app212-grades/tests/Test%202%20New.png
 
 Terminal 
 
