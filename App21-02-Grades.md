@@ -69,13 +69,13 @@ Link to the Terminal Window Tests Stage 2 (2/2)
 https://github.com/BNU-CO452/bluej-apps21-StefanAllen19/blob/master/app212-grades/tests/Test02.txt
 
 # Advanced Requirements
-## Transcript .png
+Transcript.png
 https://github.com/BNU-CO452/bluej-apps21-StefanAllen19/blob/master/app212-grades/tests/Extra%201.png
 https://github.com/BNU-CO452/bluej-apps21-StefanAllen19/blob/master/app212-grades/tests/Extra%202.png
 https://github.com/BNU-CO452/bluej-apps21-StefanAllen19/blob/master/app212-grades/tests/Extra%203.png
-## BJ Screen shot
+BJ Screenshot
 https://github.com/BNU-CO452/bluej-apps21-StefanAllen19/blob/master/app212-grades/tests/Extra%204.png
-## Transcript
+Transcript
 https://github.com/BNU-CO452/bluej-apps21-StefanAllen19/blob/master/app212-grades/tests/Extra.txt
 
 Testing Stage 1
