@@ -47,11 +47,11 @@ Testing Stage 1
 
 https://raw.githubusercontent.com/BNU-CO452/bluej-apps21-StefanAllen19/master/app212-grades/tests/Test%201.PNG
 
-Testing Stage 1/2
+Testing Stage 1/2 (4 students) 
 
 https://raw.githubusercontent.com/BNU-CO452/bluej-apps21-StefanAllen19/master/app212-grades/tests/Test%204%20modules.png
 
-Testing Stage 2/2
+Testing Stage 2/2 
 
 https://github.com/BNU-CO452/bluej-apps21-StefanAllen19/blob/master/app212-grades/tests/Test%202%20New.png
 
@@ -61,7 +61,7 @@ Link to the Terminal Window Tests Stage 1
 
 https://github.com/BNU-CO452/bluej-apps21-StefanAllen19/blob/master/app212-grades/tests/Test01.txt
 
-Link to the Terminal Window Tests Stage 2 (1/2)
+Link to the Terminal Window Tests Stage 2 (1/2) (4 students) 
 
 https://github.com/BNU-CO452/bluej-apps21-StefanAllen19/blob/master/app212-grades/tests/test4modules.txt
 
