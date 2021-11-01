@@ -71,7 +71,7 @@ https://github.com/BNU-CO452/bluej-apps21-StefanAllen19/blob/master/app212-grade
 
 # Advanced Requirements
 
-[](https://github.com/BNU-CO452/bluej-apps21-StefanAllen19/blob/master/app212-grades/tests/ExtraMark.PNG)
+![](https://github.com/BNU-CO452/bluej-apps21-StefanAllen19/blob/master/app212-grades/tests/ExtraMark.PNG)
 
 https://github.com/BNU-CO452/bluej-apps21-StefanAllen19/blob/master/app212-grades/tests/ExtraMark.txt
 
