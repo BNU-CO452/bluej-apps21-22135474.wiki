@@ -49,7 +49,7 @@ Marks are always whole numbers and they can be converted into grades using the f
 
 ## Testing 4 Modules
 
-![](https://raw.githubusercontent.com/BNU-CO452/bluej-apps21-StefanAllen19/master/app212-grades/tests/Test%204%20modules.png)
+![](https://github.com/BNU-CO452/bluej-apps21-StefanAllen19/blob/master/app212-grades/tests/Test%204%20modules%20new.PNG)
 
 ## Testing Stage 2
 
