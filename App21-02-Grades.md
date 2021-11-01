@@ -53,7 +53,7 @@ Marks are always whole numbers and they can be converted into grades using the f
 
 ## Testing Stage 2
 
-![](https://github.com/BNU-CO452/bluej-apps21-StefanAllen19/blob/master/app212-grades/tests/Test%202.PNG)
+![](https://github.com/BNU-CO452/bluej-apps21-StefanAllen19/blob/master/app212-grades/tests/2(new).PNG)
 
 ## Terminal 
 
