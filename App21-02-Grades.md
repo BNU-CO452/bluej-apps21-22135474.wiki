@@ -55,13 +55,17 @@ Marks are always whole numbers and they can be converted into grades using the f
 
 ![](https://github.com/BNU-CO452/bluej-apps21-StefanAllen19/blob/master/app212-grades/tests/Test%202%20New.png)
 
-## Terminal Stage 1
+## Terminal 
+
+Terminal Stage 1 
 
 https://github.com/BNU-CO452/bluej-apps21-StefanAllen19/blob/master/app212-grades/tests/Test01.txt
 
-Terminal Stage 2 
+Testing Stage 4 Modules 
 
 https://github.com/BNU-CO452/bluej-apps21-StefanAllen19/blob/master/app212-grades/tests/test4modules.txt
+
+Terminal Stage 2
 
 https://github.com/BNU-CO452/bluej-apps21-StefanAllen19/blob/master/app212-grades/tests/Test02.txt
 
