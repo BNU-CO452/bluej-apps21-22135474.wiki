@@ -45,14 +45,14 @@ Marks are always whole numbers and they can be converted into grades using the f
 
 Testing Stage 1 
 
-!https://raw.githubusercontent.com/BNU-CO452/bluej-apps21-StefanAllen19/master/app212-grades/tests/Test%201.PNG
+!(https://raw.githubusercontent.com/BNU-CO452/bluej-apps21-StefanAllen19/master/app212-grades/tests/Test%201.PNG)
 
 Testing Stage 2 
 
-!https://raw.githubusercontent.com/BNU-CO452/bluej-apps21-StefanAllen19/master/app212-grades/tests/Test%204%20modules.png
+!(https://raw.githubusercontent.com/BNU-CO452/bluej-apps21-StefanAllen19/master/app212-grades/tests/Test%204%20modules.png)
 
 
-!https://github.com/BNU-CO452/bluej-apps21-StefanAllen19/blob/master/app212-grades/tests/Test%202%20New.png
+!(https://github.com/BNU-CO452/bluej-apps21-StefanAllen19/blob/master/app212-grades/tests/Test%202%20New.png)
 
 Terminal Stage 1
 
@@ -67,15 +67,15 @@ https://github.com/BNU-CO452/bluej-apps21-StefanAllen19/blob/master/app212-grade
 # Advanced Requirements
 Transcript.png
 
-!https://github.com/BNU-CO452/bluej-apps21-StefanAllen19/blob/master/app212-grades/tests/Extra%201.png
+!(https://github.com/BNU-CO452/bluej-apps21-StefanAllen19/blob/master/app212-grades/tests/Extra%201.png)
 
-!https://github.com/BNU-CO452/bluej-apps21-StefanAllen19/blob/master/app212-grades/tests/Extra%202.png
+!(https://github.com/BNU-CO452/bluej-apps21-StefanAllen19/blob/master/app212-grades/tests/Extra%202.png)
 
-!https://github.com/BNU-CO452/bluej-apps21-StefanAllen19/blob/master/app212-grades/tests/Extra%203.png
+!(https://github.com/BNU-CO452/bluej-apps21-StefanAllen19/blob/master/app212-grades/tests/Extra%203.png)
 
 BJ Screenshot
 
-!https://github.com/BNU-CO452/bluej-apps21-StefanAllen19/blob/master/app212-grades/tests/Extra%204.png
+!(https://github.com/BNU-CO452/bluej-apps21-StefanAllen19/blob/master/app212-grades/tests/Extra%204.png)
 
 Transcript
 
