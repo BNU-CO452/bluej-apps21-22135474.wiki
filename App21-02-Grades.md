@@ -45,7 +45,7 @@ Marks are always whole numbers and they can be converted into grades using the f
 
 Testing Stage 1 
 
-!(https://raw.githubusercontent.com/BNU-CO452/bluej-apps21-StefanAllen19/master/app212-grades/tests/Test%201.PNG)
+![](https://raw.githubusercontent.com/BNU-CO452/bluej-apps21-StefanAllen19/master/app212-grades/tests/Test%201.PNG)
 
 Testing Stage 2 
 
