@@ -115,8 +115,8 @@ A list of 5 possible limitations of its functionality or improvements that could
 
 <em>To be Added by the student</em>
 
-1. Feature/Improvement/Limitation
-2. Feature/Improvement/Limitation
-3. Feature/Improvement/Limitation
-4. Feature/Improvement/Limitation
-5. Feature/Improvement/Limitation
+1. The app has no end user interface 
+2. the app can hold multiple students with there id's
+3. The app can only hold students 
+4. The the app is limited to only one course class
+5. Adding different courses other then software engineering for example game design 
