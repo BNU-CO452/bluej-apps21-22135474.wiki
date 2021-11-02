@@ -117,6 +117,6 @@ A list of 5 possible limitations of its functionality or improvements that could
 
 1. The app has no end user interface 
 2. the app can hold multiple students with there id's
-3. The app can only hold students 
+3. The app can only hold students, not teachers or guests for example  
 4. The the app is limited to only one course class
-5. Adding different courses other then software engineering for example game design 
+5. adding an easier way to add new courses 
