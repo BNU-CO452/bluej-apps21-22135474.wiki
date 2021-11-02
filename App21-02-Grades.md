@@ -57,13 +57,9 @@ Marks are always whole numbers and they can be converted into grades using the f
 
 ## Terminal 
 
-Terminal Stage 1 
+[Terminal Stage 1](https://github.com/BNU-CO452/bluej-apps21-StefanAllen19/blob/master/app212-grades/tests/Test01.txt)
 
-https://github.com/BNU-CO452/bluej-apps21-StefanAllen19/blob/master/app212-grades/tests/Test01.txt
-
-Testing Stage 4 Modules 
-
-https://github.com/BNU-CO452/bluej-apps21-StefanAllen19/blob/master/app212-grades/tests/test4modules.txt
+[Testing Stage 4 Modules](https://github.com/BNU-CO452/bluej-apps21-StefanAllen19/blob/master/app212-grades/tests/test4modules.txt)
 
 Terminal Stage 2
 
