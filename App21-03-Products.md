@@ -48,15 +48,15 @@ Test your app by:-
 10. Add the two products to the stock list
 11. Print the details of the stock list
 
-*to be replaced by the student*
-![Product Tests](https://github.com/BNU-CO452/BlueJ-Apps/blob/master/images/app213-tests.jpg)
+![Product Tests](https://raw.githubusercontent.com/BNU-CO452/bluej-apps21-StefanAllen19/master/app213-products/tests/Testing%20Stage%201.png)
 
-*this image should be replaced by a screen shot taken by the student*
 ### Stage 2: Testing Stock List
 Test stage 2 of your app by:-
 1. Creating a Stock List
 2. Add 2 new Products
 3. Print list of 2 products
+
+![Product Tests](https://raw.githubusercontent.com/BNU-CO452/bluej-apps21-StefanAllen19/master/app213-products/tests/Testing%20Stage%202.png)
 
 ### Stage 3: Testing StockDemo
 Test stage 3 of your app by:-
@@ -70,10 +70,12 @@ Test stage 3 of your app by:-
 8. List all products that start with a phrase (e.g. "Samsung")
 9. List all products whose stock levels are below a set level
 
+![Product Tests]()
+
 <em>To be added by the student</em>
 
-[A Link to the Terminal Window Printout of Tests Stage 1]()     
-[A Link to the Terminal Window Printout of Tests Stage 2]()     
+[A Link to the Terminal Window Printout of Tests Stage 1](https://github.com/BNU-CO452/bluej-apps21-StefanAllen19/blob/master/app213-products/tests/TestingStage1.txt)     
+[A Link to the Terminal Window Printout of Tests Stage 2](https://github.com/BNU-CO452/bluej-apps21-StefanAllen19/blob/master/app213-products/tests/TestingStage2.txt)     
 [A Link to the Terminal Window Printout of Tests Stage 3]()    
 
 ## Evaluation
