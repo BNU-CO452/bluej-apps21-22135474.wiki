@@ -8,19 +8,19 @@ Each product must contain a name, and id and the quantity currently in stock.
 The application must simulate the following features
 1. Create a new product
 2. Print a product
-3. Add any number of new products to a stock list
 4. Buy various quantities of stock products
 5. Sell various quantities of stock products
+3. Add any number of new products to a stock list
 6. Print a list of all products and their stock levels   
 
 ## Main Requirements
 
 1. **Demo** Adding 10 new products to the stock list.
+5. **Demo** buying different quantities of 10 products
+6. **Demo** selling different quantities of 10 products
 2. **Remove** a product from the stock list based on ID
 3. **Print** a list of products based on part of the product name
 4. **Print** a list of products whose stock levels are low
-5. **Demo** buying different quantities of 10 products
-6. **Demo** selling different quantities of 10 products
 
 The program must use an **ArrayList<Product>** so that there is no limit to how many products can be added to stock.
 There must also be a class (StockDemo) whose sole purpose is to demonstrate that the application can meet these requirements.  
@@ -33,44 +33,42 @@ Make sure that errors messages will be displayed if a user tries to sell more of
 ## Advanced Requirements
 Add a feature so that it possible to automatically re-stock all those products that have fallen below a fixed minimum stock level.  
 
-Stage 1: Testing Product
-Test your app by:- Stefan Allen 
+## Testing
+### Stage 1: Testing Product
+Test your app by:-
+1. Creating a new product.
+2. Print that product
+3. Decrease the quantity of that product
+4. Print that product
+5. Increase the quantity of that product
+6. Print that product
+7. Decrease the quantity of that product
+8. Print that product
+9. Create another new product
+10. Add the two products to the stock list
+11. Print the details of the stock list
 
-Creating a new product.
-Print that product
-Decrease the quantity of that product
-Print that product
-Increase the quantity of that product
-Print that product
-Decrease the quantity of that product
-Print that product
-Create another new product
-Add the two products to the stock list
-Print the details of the stock list
+*to be replaced by the student*
+![Product Tests](https://github.com/BNU-CO452/BlueJ-Apps/blob/master/images/app213-tests.jpg)
 
-![Product Tests](https://raw.githubusercontent.com/BNU-CO452/bluej-apps21-StefanAllen19/master/app213-products/tests/Testing%20Stage%201.png)
+*this image should be replaced by a screen shot taken by the student*
 
-Stage 2: Testing StockDemo
-Test stage 2 of your app by:- Stefan Allen
-
-Create a StockList
-Create a StockDemo with a StockList
-Adding 10 unique products
-Listing 10 Products
-Buying different quantities (1-10) of 10 products
-Selling different quantities (1-10) of 10 products
-Remove a product
-List all products that start with a phrase (e.g. "Samsung")
-List all products whose stock levels are below a set level
-
-![Product Tests](https://raw.githubusercontent.com/BNU-CO452/bluej-apps21-StefanAllen19/master/app213-products/tests/Testing%20Stage%202.png)
-
-![Product Tests]()
+### Stage 2: Testing StockDemo
+Test stage 2 of your app by:-
+1. Create a StockList
+2. Create a StockDemo with a StockList
+3. Adding 10 unique products
+4. Listing 10 Products
+5. Buying different quantities (1-10) of 10 products
+6. Selling different quantities (1-10) of 10 products
+7. Remove a product
+8. List all products that start with a phrase (e.g. "Samsung")
+9. List all products whose stock levels are below a set level
 
 <em>To be added by the student</em>
 
-[Terminal Window Testing Stage 1](https://github.com/BNU-CO452/bluej-apps21-StefanAllen19/blob/master/app213-products/tests/TestingStage1.txt)     
-[Terminal Window Testing Stage 2](https://github.com/BNU-CO452/bluej-apps21-StefanAllen19/blob/master/app213-products/tests/TestingStage2.txt)     
+[A Link to the Terminal Window Printout of Tests Stage 1]()     
+[A Link to the Terminal Window Printout of Tests Stage 2]()     
 [A Link to the Terminal Window Printout of Tests Stage 3]()    
 
 ## Evaluation
