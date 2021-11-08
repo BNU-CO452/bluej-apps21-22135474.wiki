@@ -33,42 +33,37 @@ Make sure that errors messages will be displayed if a user tries to sell more of
 ## Advanced Requirements
 Add a feature so that it possible to automatically re-stock all those products that have fallen below a fixed minimum stock level.  
 
-## Testing
-### Stage 1: Testing Product
-Test your app by:-
-1. Creating a new product.
-2. Print that product
-3. Decrease the quantity of that product
-4. Print that product
-5. Increase the quantity of that product
-6. Print that product
-7. Decrease the quantity of that product
-8. Print that product
-9. Create another new product
-10. Add the two products to the stock list
-11. Print the details of the stock list
+Stage 1: Testing Product
+Test your app by:- Stefan Allen 
+
+Creating a new product.
+Print that product
+Decrease the quantity of that product
+Print that product
+Increase the quantity of that product
+Print that product
+Decrease the quantity of that product
+Print that product
+Create another new product
+Add the two products to the stock list
+Print the details of the stock list
 
 ![Product Tests](https://raw.githubusercontent.com/BNU-CO452/bluej-apps21-StefanAllen19/master/app213-products/tests/Testing%20Stage%201.png)
 
-### Stage 2: Testing Stock List
-Test stage 2 of your app by:-
-1. Creating a Stock List
-2. Add 2 new Products
-3. Print list of 2 products
+Stage 2: Testing StockDemo
+Test stage 2 of your app by:- Stefan Allen
+
+Create a StockList
+Create a StockDemo with a StockList
+Adding 10 unique products
+Listing 10 Products
+Buying different quantities (1-10) of 10 products
+Selling different quantities (1-10) of 10 products
+Remove a product
+List all products that start with a phrase (e.g. "Samsung")
+List all products whose stock levels are below a set level
 
 ![Product Tests](https://raw.githubusercontent.com/BNU-CO452/bluej-apps21-StefanAllen19/master/app213-products/tests/Testing%20Stage%202.png)
-
-### Stage 3: Testing StockDemo
-Test stage 3 of your app by:-
-1. Create a StockList
-2. Create a StockDemo with a StockList
-3. Adding 10 unique products
-4. Listing 10 Products
-5. Buying different quantities (1-10) of 10 products
-6. Selling different quantities (1-10) of 10 products
-7. Remove a product
-8. List all products that start with a phrase (e.g. "Samsung")
-9. List all products whose stock levels are below a set level
 
 ![Product Tests]()
 
