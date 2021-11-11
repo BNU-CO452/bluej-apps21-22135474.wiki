@@ -62,16 +62,16 @@ Test stage 2 of your app by:-
 8. List all products that start with a phrase (e.g. "Samsung")
 9. List all products whose stock levels are below a set level
 
-0-6
-![1-6](https://github.com/BNU-CO452/bluej-apps21-StefanAllen19/blob/master/app213-products/tests/TestingStage2.PNG)
-7
+## 0-6
+## ![1-6](https://github.com/BNU-CO452/bluej-apps21-StefanAllen19/blob/master/app213-products/tests/TestingStage2.PNG)
+## 7
 ![7](https://github.com/BNU-CO452/bluej-apps21-StefanAllen19/blob/master/app213-products/tests/ProductRemoved.PNG)
-8
-![8](https://github.com/BNU-CO452/bluej-apps21-StefanAllen19/blob/master/app213-products/tests/Find%20Product%20Based%20on%20ID.PNG)
-9
+## 8
+## ![8](https://github.com/BNU-CO452/bluej-apps21-StefanAllen19/blob/master/app213-products/tests/Find%20Product%20Based%20on%20ID.PNG)
+## 9
 ![9](https://github.com/BNU-CO452/bluej-apps21-StefanAllen19/blob/master/app213-products/tests/List%20of%20products%20below%20a%20set%20level.PNG)
 
-Advanced Requirements
+## Advanced Requirements
 ![Advanced](https://github.com/BNU-CO452/bluej-apps21-StefanAllen19/blob/master/app213-products/tests/below%20at%20set%20level.PNG)
 
 [Terminal Window Testing Stage 1](https://github.com/BNU-CO452/bluej-apps21-StefanAllen19/blob/master/app213-products/tests/TestingStage1.txt)     
