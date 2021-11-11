@@ -67,19 +67,18 @@ Test stage 2 of your app by:-
 7
 ![7](https://github.com/BNU-CO452/bluej-apps21-StefanAllen19/blob/master/app213-products/tests/ProductRemoved.PNG)
 8
-![8](#)
+![8](https://github.com/BNU-CO452/bluej-apps21-StefanAllen19/blob/master/app213-products/tests/Find%20Product%20Based%20on%20ID.PNG)
 9
-![9](#)
+![9](https://github.com/BNU-CO452/bluej-apps21-StefanAllen19/blob/master/app213-products/tests/List%20of%20products%20below%20a%20set%20level.PNG)
 
 Advanced Requirements
-![Advanced](#)
+![Advanced](https://github.com/BNU-CO452/bluej-apps21-StefanAllen19/blob/master/app213-products/tests/below%20at%20set%20level.PNG)
 
 [Terminal Window Testing Stage 1](https://github.com/BNU-CO452/bluej-apps21-StefanAllen19/blob/master/app213-products/tests/TestingStage1.txt)     
-[Terminal Window Testing Stage 2 1-6]()     
-[Terminal Window Testing Stage 2 7]()    
-[Terminal Window Testing Stage 2 8]() 
-[Terminal Window Testing Stage 2 9]() 
-[Terminal Window Testing Stage 2 Advanced]() 
+[Terminal Window Testing Stage 2 1-6](https://github.com/BNU-CO452/bluej-apps21-StefanAllen19/blob/master/app213-products/tests/TestingStage2.txt)     
+[Terminal Window Testing Stage 2 7](https://github.com/BNU-CO452/bluej-apps21-StefanAllen19/blob/master/app213-products/tests/ProductRemoved.txt)    
+[Terminal Window Testing Stage 2 9](https://github.com/BNU-CO452/bluej-apps21-StefanAllen19/blob/master/app213-products/tests/List%20of%20product%20below%20set%20level) 
+[Terminal Window Testing Stage 2 Advanced](https://github.com/BNU-CO452/bluej-apps21-StefanAllen19/blob/master/app213-products/tests/below%20at%20set%20level.PNG) 
 
 ## Evaluation
 A list of 5 possible limitations of its functionality or improvements that could be made to this application to make it more useful
