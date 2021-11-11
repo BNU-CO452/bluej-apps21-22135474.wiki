@@ -78,6 +78,7 @@ Test stage 2 of your app by:-
 [Terminal Window Testing Stage 2 1-6](https://github.com/BNU-CO452/bluej-apps21-StefanAllen19/blob/master/app213-products/tests/TestingStage2.txt)     
 [Terminal Window Testing Stage 2 7](https://github.com/BNU-CO452/bluej-apps21-StefanAllen19/blob/master/app213-products/tests/ProductRemoved.txt)    
 [Terminal Window Testing Stage 2 9](https://github.com/BNU-CO452/bluej-apps21-StefanAllen19/blob/master/app213-products/tests/List%20of%20product%20below%20set%20level) 
+
 [Terminal Window Testing Stage 2 Advanced](https://github.com/BNU-CO452/bluej-apps21-StefanAllen19/blob/master/app213-products/tests/below%20at%20set%20level.PNG) 
 
 ## Evaluation
