@@ -63,9 +63,16 @@ Test stage 2 of your app by:-
 9. List all products whose stock levels are below a set level
 
 ![](#)
+![](#)
+![](#)
+![](#)
 
 [Terminal Window Testing Stage 1](https://github.com/BNU-CO452/bluej-apps21-StefanAllen19/blob/master/app213-products/tests/TestingStage1.txt)     
-[Terminal Window Testing Stage 2]()        
+[Terminal Window Testing Stage 2 1-6](https://github.com/BNU-CO452/bluej-apps21-StefanAllen19/blob/master/app213-products/tests/TestingStage2.PNG)     
+[Terminal Window Testing Stage 2 7](https://github.com/BNU-CO452/bluej-apps21-StefanAllen19/blob/master/app213-products/tests/ProductRemoved.PNG)    
+[Terminal Window Testing Stage 2 8]() 
+[Terminal Window Testing Stage 2 9]() 
+[Terminal Window Testing Stage 2 Advanced]() 
 
 ## Evaluation
 A list of 5 possible limitations of its functionality or improvements that could be made to this application to make it more useful
