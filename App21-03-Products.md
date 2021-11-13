@@ -86,8 +86,8 @@ A list of 5 possible limitations of its functionality or improvements that could
 
 <em>To be Added by the student</em>
 
-1. Feature/Improvement/Limitation
-2. Feature/Improvement/Limitation
-3. Feature/Improvement/Limitation
-4. Feature/Improvement/Limitation
-5. Feature/Improvement/Limitation
+1. Doesn't have any payment method / adding a payment method and a budget based system making sure you can't go into below.
+2. Add a way to quickly add and sell products based on ID and Name, in the current model adding 100 products would be tedious    
+3. Adding a feature to automate the buying/selling/adding to have an automatic system based on stock level and current demand 
+4. Adding a randomised future so a product could be scanned in and given a random ID that's doesn't exist on the system
+5. Could add a user interface to easily control the level of stock in an easy and simple Ui 
