@@ -81,17 +81,17 @@ Please watch this video [How to Create Class and Use Case Diagrams using Visual 
 
 | Test No | Proposed Test | Data Entered | Expected Result | Actual Result | Comments |
 |:---:|-----|------|------|------|------|
-| 01 | Print products | "print" | 10 Products printed | 10 products printed in app | application prints 10 products from stock demo |
-| 02 | Quit App | "quit" | Application ends | application stops working | application shut down |
-| 03 | Add Product | "add", new ID and name | Product added | added a new product | base on id and name |
-| 04 | Add Product | "add", existing ID | Error Message | add new product with existing id | error message displayed  |
-| 05 | Remove Product | "remove", existing ID | Product Removed | product removed from list | removed product based on ID |
-| 06 | Remove Product | "remove", non-existing ID | Error Message | error message | error message saying ID doesn't exist |
-| 07 | Buy Product | "buy", id = 100, amount = 4 | Stock increased by 4 | buy stock based on input amount | user enters the amount they would like to buy  |
-| 08 | Sell Product | "sell", id = 100, amount = 4 | Stock decreased by 4 | sell stock based on input amount | user enters the amount they would like to sell |
-| 09 | Search Products | "search", name = "xxx" | Products that match "xxx" | finds a product and prints | prints the product found with id and name |
-| 10 | Low stock Products | "low stock", quantity = 1 | List of low stock products | list all products low in stock  | all products below 5 |
-| 11 | Re-stock Products | "re-stock", quantity = 1 | List of products re-stocked | restock all products | restocks all products below 3 and increases it by 10 |
+| 01 | Print products | "print" | 10 Products printed | 10 Products printed in-app | Application prints 10 products from stock demo |
+| 02 | Quit App | "quit" | Application ends | Application stops working | Application shut down |
+| 03 | Add Product | "add", new ID and name | Product added | Added a new product | Base on id and name |
+| 04 | Add Product | "add", existing ID | Error Message | Add a new product with existing id | Error message displayed  |
+| 05 | Remove Product | "remove", existing ID | Product Removed | Product removed from list | Removed product based on ID |
+| 06 | Remove Product | "remove", non-existing ID | Error Message | Error message | Error message saying ID doesn't exist |
+| 07 | Buy Product | "buy", id = 100, amount = 4 | Stock increased by 4 | Buy stock based on input amount | User enters the amount they would like to buy  |
+| 08 | Sell Product | "sell", id = 100, amount = 4 | Stock decreased by 4 | Sell stock based on input amount | User enters the amount they would like to sell |
+| 09 | Search Products | "search", name = "xxx" | Products that match "xxx" | Finds a product and prints | Prints the product found with id and name |
+| 10 | Low stock Products | "low stock", quantity = 1 | List of low stock products | List all products low in stock  | All products below 5 |
+| 11 | Re-stock Products | "re-stock", quantity = 1 | List of products re-stocked | Restock all products | Restocks all products below 3 and increases it by 10 |
 
 *The student must provide a link to a text file recording (or recordings) of this testing from a terminal window*   
 
