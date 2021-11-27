@@ -99,11 +99,10 @@ Please watch this video [How to Create Class and Use Case Diagrams using Visual 
 
 [Tests Main Requirements.txt](https://github.com/BNU-CO452/bluej-apps21-StefanAllen19/blob/master/app214-stock/Testing/Main%20Requirements.txt)   
 
-[Tests 1 to 6.txt]()
+[Tests 1 to 10.txt](https://github.com/BNU-CO452/bluej-apps21-StefanAllen19/blob/master/app214-stock/Testing/1-10.txt)
 
-[Tests 7 to 10.txt]()  
+[Tests 11.txt](https://github.com/BNU-CO452/bluej-apps21-StefanAllen19/blob/master/app214-stock/Testing/11-restock.txt)  
 
-[Tests 11.txt]()  
 
 ## Evaluation (10  Marks)
 *Imagine that Amazon was considering switching to use your java application, name the 5 most important features that you would need to add in order for it to be useable to Amazon*
