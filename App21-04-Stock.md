@@ -101,7 +101,9 @@ Please watch this video [How to Create Class and Use Case Diagrams using Visual 
 
 [Tests 1 to 6.txt]()
 
-[Tests 7 to 11.txt]()  
+[Tests 7 to 10.txt]()  
+
+[Tests 11.txt]()  
 
 ## Evaluation (10  Marks)
 *Imagine that Amazon was considering switching to use your java application, name the 5 most important features that you would need to add in order for it to be useable to Amazon*
