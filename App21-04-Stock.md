@@ -96,8 +96,11 @@ Please watch this video [How to Create Class and Use Case Diagrams using Visual 
 *The student must provide a link to a text file recording (or recordings) of this testing from a terminal window*   
 
 [Tests basic.txt](https://github.com/BNU-CO452/bluej-apps21-StefanAllen19/blob/master/app214-stock/Testing/Basic%20Requirements%20-%20User%20Menu.txt)   
+
 [Tests Main Requirements.txt](https://github.com/BNU-CO452/bluej-apps21-StefanAllen19/blob/master/app214-stock/Testing/Main%20Requirements.txt)   
+
 [Tests 1 to 6.txt]()
+
 [Tests 7 to 11.txt]()  
 
 ## Evaluation (10  Marks)
