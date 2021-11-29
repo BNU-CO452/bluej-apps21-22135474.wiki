@@ -89,7 +89,7 @@ Please watch this video [How to Create Class and Use Case Diagrams using Visual 
 | 06 | Remove Product | "remove", non-existing ID | Error Message | Error message | Error message saying ID doesn't exist |
 | 07 | Buy Product | "buy", id = 100, amount = 4 | Stock increased by 4 | Buy stock based on input amount | User enters the amount they would like to buy  |
 | 08 | Sell Product | "sell", id = 100, amount = 4 | Stock decreased by 4 | Sell stock based on input amount | User enters the amount they would like to sell |
-| 09 | Search Products | "search", name = "xxx" | Products that match "xxx" | Finds a product and prints | Prints the product found with id and name |
+| 09 | Search Products | "search", name = "xxx" | Products that match "xxx" | // | // |
 | 10 | Low stock Products | "low stock", quantity = 1 | List of low stock products | List all products low in stock  | All products below 5 |
 | 11 | Re-stock Products | "re-stock", quantity = 1 | List of products re-stocked | Restock all products | Restocks all products below 3 and increases it by 10 |
 
