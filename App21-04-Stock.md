@@ -99,9 +99,9 @@ Please watch this video [How to Create Class and Use Case Diagrams using Visual 
 
 [Tests Main Requirements.txt](https://github.com/BNU-CO452/bluej-apps21-StefanAllen19/blob/master/app214-stock/Testing/Main%20Requirements.txt)   
 
-[Tests 1 to 10.txt 1/2](https://github.com/BNU-CO452/bluej-apps21-StefanAllen19/blob/master/app214-stock/Testing/1-10.txt)
+[Tests 1 to 5.txt 1/2](https://github.com/BNU-CO452/bluej-apps21-StefanAllen19/blob/master/app214-stock/Testing/1-10.txt)
 
-[Tests 1 to 10.txt 2/2](https://github.com/BNU-CO452/bluej-apps21-StefanAllen19/blob/master/app214-stock/Testing/1-10-2.txt)
+[Tests 5 to 10.txt 2/2](https://github.com/BNU-CO452/bluej-apps21-StefanAllen19/blob/master/app214-stock/Testing/1-10-2.txt)
 
 [Tests 11.txt](https://github.com/BNU-CO452/bluej-apps21-StefanAllen19/blob/master/app214-stock/Testing/11-restock.txt)  
 
