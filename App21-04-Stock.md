@@ -111,5 +111,5 @@ Please watch this video [How to Create Class and Use Case Diagrams using Visual 
 1. Needs to have a server or database where product levels can be stored, making sure that new products can be scanned in and out.
 2. The interface is very basic and doesn't meet industry standards, adding a way to edit the graphics of the interface to meet amazons colour scheme. 
 3. Amazon is built around automation so making a way for the application to be fully automatic with no human input other than the products
-4. The app needs a randomised future to scan a product or enter it with a name and making sure it's given an id that doesn't exist
+4. The app needs a randomised future to scan a product or enter it with a name and make sure it's given an id that doesn't exist
 5. Log into the system, making sure only amazon employees can access it.
