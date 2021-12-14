@@ -1,5 +1,5 @@
 # App21-06: Zuul Game - Console Application
-*[IntelliJ Ultimate IDEA Template](https://github.com/BNU-CO452/bluej-apps21-22135474/blob/master/app216-zuul/Test/Capture.PNG)*
+*![](https://github.com/BNU-CO452/bluej-apps21-22135474/blob/master/app216-zuul/Test/Capture.PNG)*
 
 ## Description (10 Marks)
 *The student should replace description below with a full description of their specific game, including how the game can be won or lost*     
