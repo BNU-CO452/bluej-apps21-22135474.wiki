@@ -71,22 +71,22 @@ These walkthroughs should include*
 *Each member of the team must have posted at least 3 issues and a total of 10 issues*
 
 Stefan:
-1.
-2.
-3.
+1. Wrong java package
+2. Issue with preditor doing damage 
+3. Protection stat wasn't adding health   
 
 Mo:
-1.
-2.
-3.
+1. issue with installing IntelliJ 
+2. Error picking up items 
+3. Experience with the programming Lanauge 
 
 Ben:
-1.
-2.
-3.
+1. Version differences with missing features  
+2. Health was set to high 
+3. issue with going between room's
 
 ## Application Evaluation (10 Marks for 5 improvements)
-*An evaluation with list of at least 5 ways the game can be improved or extended.*
+*An evaluation with a list of at least 5 ways the game can be improved or extended.*
 
 Stefan:
 1.
