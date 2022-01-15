@@ -1,5 +1,4 @@
 # App21-06: Zuul Game - Console Application
-*![](https://github.com/BNU-CO452/bluej-apps21-22135474/blob/master/app216-zuul/Test/Capture.PNG)*
 
 ## Description (10 Marks)
 *The student should replace description below with a full description of their specific game, including how the game can be won or lost*     
@@ -26,6 +25,8 @@ Students can work in teams of 2 for this application.
 
 ## Example Zuul Locations
 *Replaced by a simple diagram showing how all the locations connect*
+
+*![](https://github.com/BNU-CO452/bluej-apps21-22135474/blob/master/Predator/Test/Screenshot%202022-01-15%20221101.png)*
 
 ## Software Design
 
