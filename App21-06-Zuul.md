@@ -38,6 +38,8 @@ Students can work in teams of 2 for this application.
 ### UML Class Diagram (20 marks for 10 classes)
 *The student should replace this class diagram with a class diagram of their completed game* 
 
+!(https://github.com/BNU-CO452/bluej-apps21-22135474/blob/master/Predator/Test/unknown.png)
+
 The design must be an extension of this basic design which is based on the [Command Design Pattern](https://refactoring.guru/design-patterns/command).
 Using this pattern each **Command** is a kind of **ZuulCommand** (inheritance) and is responsible for executing that command.
 
