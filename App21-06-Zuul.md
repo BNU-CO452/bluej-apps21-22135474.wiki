@@ -59,7 +59,7 @@ These walkthroughs should include*
 
 1. Going into each of the rooms
 2. Winning the game
-3. Loosing the game
+3. Losing the game
 4. Picking up each item
 5. Using each item
 6. Using each command word
@@ -78,7 +78,7 @@ Stefan:
 Mo:
 1. issue with installing IntelliJ 
 2. Error picking up items 
-3. Experience with the programming Lanauge 
+3. Experience with the programming Language 
 
 Ben:
 1. Version differences with missing features  
@@ -89,13 +89,13 @@ Ben:
 *An evaluation with a list of at least 5 ways the game can be improved or extended.*
 
 Stefan:
-1.
-2.
+1. Adding a time-based element
+2. The game could have more items 
 
 Mo:
-1.
-2.
+1. Adding more rooms to the map 
+2. Having an alternate way to flee from the predator/multiple ending 
 
 Ben:
-1.
-2.
+1. Could build the game in an engine with 3d models bringing it to 3d 
+2. Could add a health bar for preditor meaning could be a way to kill it rather than just running
