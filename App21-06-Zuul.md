@@ -26,7 +26,6 @@ Students can work in teams of 2 for this application.
 
 ## Example Zuul Locations
 *Replaced by a simple diagram showing how all the locations connect*
-![https://github.com/BNU-CO452/bluej-apps21-22135474/blob/master/app216-zuul/Test/Capture.PNG)*
 
 ## Software Design
 
