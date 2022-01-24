@@ -44,21 +44,21 @@ The student should replace this class diagram with a class diagram of their comp
 *Each member of the team must product at least 10 Black Box tests and a minimum of 20 in total*
 | Test No | Proposed Test | Data Entered | Expected Result | Actual Result | Comments |
 |:---:|-----|------|------|------|------|    
-| 01 | Forwards from starting | move forward | Enter Slit |  | |    
-| 02 | Search at starting | find items |  |  | |    
-| 03 | Backwards from Hallway | move backwords |  |  | | 
-| 04 | Search at Hallway | find items |  |  | |    
-| 05 | Forwards from hallway | move right |  |  | |  
-| 06 | Backwards from study area | go back |  |  | | 
-| 07 | Search at study area | search items |  |  | | 
-| 08 | Forward from study area | go right |  |  | | 
-| 09 | Backwards from staircase | go backwords |  |  | | 
-| 10 | Search at staircase | pickup items |  |  | |   
-| 11 | Forwards at staircase | go down and left |  |  | |  
-| 12 | Backwards at library | turn backwards |  |  | | 
-| 13 | Search at library | pickup items |  |  | |    
-| 14 | Forwards at library | go left |  |  | | 
-| 15 | Backwards at hallway | go back |  |  | | 
+| 01 | Forwards from starting | move forward | Enter hallway |  | |    
+| 02 | Search at starting | find items | items picked up |  | |    
+| 03 | Backwards from Hallway | move backwords | back to start |  | | 
+| 04 | Search at Hallway | find items | items picked up |  | |    
+| 05 | Forwards from hallway | move right | enter study area |  | |  
+| 06 | Backwards from study area | go back | back to hallway |  | | 
+| 07 | Search at study area | search items | items picked up |  | | 
+| 08 | Forward from study area | go right | enter staircase |  | | 
+| 09 | Backwards from staircase | go backwords | back to study area |  | | 
+| 10 | Search at staircase | pickup items | items picked up |  | |   
+| 11 | Forwards at staircase | go down and left | enter libary |  | |  
+| 12 | Backwards at library | turn backwards | back to staircase |  | | 
+| 13 | Search at library | pickup items | items picked up |  | |    
+| 14 | Forwards at library | go left | enter hallway |  | | 
+| 15 | Backwards at hallway | go back | back to libary |  | | 
 | 16 | Search at hallway | pickup items |  |  | | 
 | 17 | Forwards at hallway | move left |  |  | |    
 | 18 | Backwards at Ground Floor | move back |  |  | | 
