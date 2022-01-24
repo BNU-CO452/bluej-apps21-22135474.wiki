@@ -63,7 +63,7 @@ The student should replace this class diagram with a class diagram of their comp
 | 17 | Forwards at hallway | move left |  |  | |    
 | 18 | Backwards at Ground Floor | move back |  |  | | 
 | 19 | Search at Ground Floor | pickup items |  |  | | 
-| 20 | Forwards at Ground Floor | game wonn escaped preditor |  |  | |   
+| 20 | Forwards at Ground Floor | game won escaped preditor |  |  | |   
 ## Game Walkthroughs (Testing 40% of total)
 
 *To test the game the student must produce one example walkthrough of playing the game such as the one shown below, and demonstrate a walkthrough live.
