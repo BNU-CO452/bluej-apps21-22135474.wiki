@@ -26,14 +26,14 @@ Students can work in teams of 2 for this application.
 ## Example Zuul Locations
 *Replaced by a simple diagram showing how all the locations connect*
 
-*![](https://github.com/BNU-CO452/bluej-apps21-22135474/blob/master/Predator/Test/Screenshot%202022-01-15%20221101.png)*
+*![]()*
 
 ## Software Design
 
 ### UML Use Case Diagram (20 Marks for 10 use cases)
 *The student should add a use case diagram summarising the functionality of the game* 
 
-![Use Case Diagram](https://github.com/BNU-CO452/BlueJ-Apps/blob/master/images/App06%20Use%20Cases.jpg)  
+![Use Case Diagram](https://github.com/BNU-CO452/bluej-apps21-22135474/blob/master/Predator/Test/Screenshot%202022-01-15%20221101.png)  
 
 ### UML Class Diagram (20 marks for 10 classes)
 *The student should replace this class diagram with a class diagram of their completed game* 
