@@ -44,26 +44,26 @@ The student should replace this class diagram with a class diagram of their comp
 *Each member of the team must product at least 10 Black Box tests and a minimum of 20 in total*
 | Test No | Proposed Test | Data Entered | Expected Result | Actual Result | Comments |
 |:---:|-----|------|------|------|------|    
-| 01 | Forwards from starting | "Go South" from valley | Enter Slit |  | |    
-| 02 | Search at starting |  |  |  | |    
-| 03 | Backwards from Hallway |  |  |  | | 
-| 04 | Search at Hallway |  |  |  | |    
-| 05 | Forwards from hallway |  |  |  | |  
-| 06 | Backwards from study area |  |  |  | | 
-| 07 | Search at study area |  |  |  | | 
-| 08 | Forward from study area |  |  |  | | 
-| 09 | Backwards from staircase |  |  |  | | 
-| 10 | Search at staircase |  |  |  | |   
-| 11 | Forwards at staircase |  |  |  | |  
-| 12 | Backwards at library |  |  |  | | 
-| 13 | Search at library |  |  |  | |    
-| 14 | Forwards at library |  |  |  | | 
-| 15 | Backwards at hallway |  |  |  | | 
-| 16 | Search at hallway |  |  |  | | 
-| 17 | Forwards at hallway |  |  |  | |    
-| 18 | Backwards at Ground Floor |  |  |  | | 
-| 19 | Search at Ground Floor |  |  |  | | 
-| 20 | Forwards at Ground Floor |  |  |  | |   
+| 01 | Forwards from starting | move forward | Enter Slit |  | |    
+| 02 | Search at starting | find items |  |  | |    
+| 03 | Backwards from Hallway | move backwords |  |  | | 
+| 04 | Search at Hallway | find items |  |  | |    
+| 05 | Forwards from hallway | move right |  |  | |  
+| 06 | Backwards from study area | go back |  |  | | 
+| 07 | Search at study area | search items |  |  | | 
+| 08 | Forward from study area | go right |  |  | | 
+| 09 | Backwards from staircase | go backwords |  |  | | 
+| 10 | Search at staircase | pickup items |  |  | |   
+| 11 | Forwards at staircase | go down and left |  |  | |  
+| 12 | Backwards at library | turn backwards |  |  | | 
+| 13 | Search at library | pickup items |  |  | |    
+| 14 | Forwards at library | go left |  |  | | 
+| 15 | Backwards at hallway | go back |  |  | | 
+| 16 | Search at hallway | pickup items |  |  | | 
+| 17 | Forwards at hallway | move left |  |  | |    
+| 18 | Backwards at Ground Floor | move back |  |  | | 
+| 19 | Search at Ground Floor | pickup items |  |  | | 
+| 20 | Forwards at Ground Floor | game wonn escaped preditor |  |  | |   
 ## Game Walkthroughs (Testing 40% of total)
 
 *To test the game the student must produce one example walkthrough of playing the game such as the one shown below, and demonstrate a walkthrough live.
