@@ -40,6 +40,13 @@ Using this pattern each **Command** is a kind of **ZuulCommand** (inheritance) a
 
 *The student should include a more detailed Class Diagram *
 
+UML Class Diagram (20 marks for 10 classes)
+The student should replace this class diagram with a class diagram of their completed game
+
+The design must be an extension of this basic design which is based on the Command Design Pattern. Using this pattern each Command is a kind of ZuulCommand (inheritance) and is responsible for executing that command.
+
+![Use Case Diagram](https://github.com/BNU-CO452/bluej-apps21-22135474/blob/master/Predator/Test/unknown.png) 
+
 ## Black Box Testing (40 marks for 20 Black Box Tests)
 *Each member of the team must product at least 10 Black Box tests and a minimum of 20 in total*
 | Test No | Proposed Test | Data Entered | Expected Result | Actual Result | Comments |
