@@ -59,11 +59,11 @@ The student should replace this class diagram with a class diagram of their comp
 | 13 | Search at library | pickup items | items picked up |  | |    
 | 14 | Forwards at library | go left | enter hallway |  | | 
 | 15 | Backwards at hallway | go back | back to libary |  | | 
-| 16 | Search at hallway | pickup items |  |  | | 
-| 17 | Forwards at hallway | move left |  |  | |    
-| 18 | Backwards at Ground Floor | move back |  |  | | 
-| 19 | Search at Ground Floor | pickup items |  |  | | 
-| 20 | Forwards at Ground Floor | game won escaped preditor |  |  | |   
+| 16 | Search at hallway | pickup items | items picked up |  | | 
+| 17 | Forwards at hallway | move left | enter ground floor |  | |    
+| 18 | Backwards at Ground Floor | move back | back to hallway |  | | 
+| 19 | Search at Ground Floor | pickup items | items picked up |  | | 
+| 20 | Forwards at Ground Floor | game won escaped preditor | enter outside game won |  | |   
 ## Game Walkthroughs (Testing 40% of total)
 
 *To test the game the student must produce one example walkthrough of playing the game such as the one shown below, and demonstrate a walkthrough live.
