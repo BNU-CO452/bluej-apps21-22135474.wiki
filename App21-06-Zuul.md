@@ -77,7 +77,7 @@ These walkthroughs should include*
 6. Using each command word
 7. Updating the player status and score
    
-Example Game - https://github.com/BNU-CO452/bluej-apps21-22135474/commit/434a7ad5da9e24940be369565da3dae8edbdd184
+Transcript - https://github.com/BNU-CO452/bluej-apps21-22135474/commit/434a7ad5da9e24940be369565da3dae8edbdd184
 
 ## Programming Issues (20 marks for 10 issues)
 *Each member of the team must have posted at least 3 issues and a total of 10 issues*
