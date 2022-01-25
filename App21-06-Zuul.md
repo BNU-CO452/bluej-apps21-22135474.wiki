@@ -3,7 +3,32 @@
 ## Description (10 Marks)
 *The student should replace description below with a full description of their specific game, including how the game can be won or lost*     
 *The student should replace the general user requirements with a full set of specific user requirements of their specific game* 
-   
+
+The game is called the preditor and the goal of the game is to get outside of the building before getting killed and losing the game to the preditor, The game consists of 8 rooms where the user can go between each room, there will be a different item that the user can pick and used to try and escape the building to get the win, in the game you have to pick up specific and if you don't get those items before you finish the game that's how you lose as you don't have enough protection or strength to be able to beat the preditor.
+
+Rooms:
+Classroom 
+hallway
+preditor 
+study area 
+Staircase 
+Libary 
+Hallway 
+Groundfloor 
+Outside 
+
+Items:
+Torch
+Foam Battle Ax
+Pen
+Coat
+Notepad
+Dojigiri Katana
+Diary
+Rusty Key
+Heavy Coat
+Bugatti La Voiture Noire
+
 This game is based on the classic console based game  *Colossal Cave Adventure* by Will Crowther (1975) see
 * [Colossal Cave Adventure Play Through](https://www.youtube.com/watch?v=O3etkSoHrR8&ab_channel=GladeSwope)   
 * [Colossal Cave Adventure Short Play](https://www.youtube.com/watch?v=sfGrPM5Bxeo&ab_channel=FridayNightArcade)   
