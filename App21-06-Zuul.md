@@ -4,7 +4,7 @@
 *The student should replace description below with a full description of their specific game, including how the game can be won or lost*     
 *The student should replace the general user requirements with a full set of specific user requirements of their specific game* 
 
-The game is called the preditor and the goal of the game is to get outside of the building before getting killed and losing the game to the preditor, The game consists of 8 rooms where the user can go between each room, there will be a different item that the user can pick and used to try and escape the building to get the win, in the game you have to pick up specific and if you don't get those items before you finish the game that's how you lose as you don't have enough protection or strength to be able to beat the preditor.
+The game is called the preditor and the goal of the game is to get outside of the building before getting killed and losing the game to the preditor, The game consists of 8 rooms where the user can go between each room, there will be a different item that the user can pick and used to try and escape the building to get the win, in the game you have to pick up specific items and if you don't get those items before you finish the game that's how you lose as you don't have enough protection or strength to be able to beat the preditor.
 
 Rooms:
 Classroom,
